@@ -1,0 +1,208 @@
+<!doctype html>
+<html lang="pt-br">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Você é Capaz – Transforme medo em coragem em 30 dias</title>
+  <meta name="description" content="Método simples para romper o medo, reprogramar sua mente e construir disciplina sustentável em 30 dias.">
+  <meta property="og:title" content="Você é Capaz – Transforme medo em coragem em 30 dias">
+  <meta property="og:description" content="Clareza mental, gestão emocional e micro-hábitos para resultados reais.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="assets/capa.jpg">
+  <meta property="og:url" content="">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Merriweather:wght@400;700;900&family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --azul:#0b2340; --azul-2:#0e2d56; --cinza:#f2f4f7; --cinza-2:#d7dde5;
+      --dourado:#d3a63b; --dourado-2:#f2c15b; --branco:#ffffff; --texto:#0b1320;
+    }
+    *{box-sizing:border-box}
+    html,body{margin:0;padding:0;background:var(--azul);color:var(--branco);font-family:Inter,system-ui,Segoe UI,Roboto,Arial,sans-serif}
+    a{color:inherit;text-decoration:none}
+    img{max-width:100%;display:block}
+    .container{width:min(1120px,92%);margin:0 auto}
+    .btn{display:inline-block;background:var(--dourado);color:#1b1200;padding:14px 22px;border-radius:12px;font-weight:700;transition:.2s;box-shadow:0 8px 20px rgba(211,166,59,.2)}
+    .btn:hover{transform:translateY(-1px);box-shadow:0 10px 24px rgba(211,166,59,.3)}
+    .btn.outline{background:transparent;border:2px solid var(--dourado);color:var(--dourado)}
+    /* Sticky CTA */
+    .sticky{position:sticky;top:0;z-index:50;background:rgba(7,21,39,.85);backdrop-filter:blur(6px);border-bottom:1px solid rgba(255,255,255,.08)}
+    .sticky .wrap{display:flex;align-items:center;justify-content:space-between;padding:10px 0}
+    .brand{display:flex;gap:10px;align-items:center}
+    .logo{width:30px;height:30px;border-radius:50%;background:radial-gradient(circle at 30% 30%, var(--dourado-2), var(--dourado))}
+    .brand span{font-weight:900;font-family:Merriweather,serif;letter-spacing:.4px}
+    header.hero{
+      background: radial-gradient(1200px 600px at 20% -10%, #173a6b 0%, transparent 60%), linear-gradient(180deg, var(--azul) 0%, #09192e 100%);
+      padding: 56px 0 40px;border-bottom:1px solid rgba(255,255,255,.06);
+    }
+    .hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:40px;align-items:center}
+    .headline{font-family:Merriweather,serif;font-size:clamp(28px,4vw,46px);line-height:1.08;margin:6px 0 14px;color:#fff}
+    .sub{color:#dfe7f2;font-size:clamp(15px,2.3vw,18px);margin:0 0 22px}
+    .kickers{display:flex;gap:12px;flex-wrap:wrap;margin:16px 0 28px}
+    .kicker{background:rgba(211,166,59,.08);color:#ffe8b0;border:1px solid rgba(211,166,59,.25);padding:8px 12px;border-radius:999px;font-size:13px}
+    .book-mock{background:#0a1e38;border:1px solid rgba(255,255,255,.08);border-radius:18px;padding:14px}
+    .book-mock img{border-radius:12px}
+    section.light{background:var(--cinza);color:var(--texto)}
+    section.light .container{padding:64px 0}
+    section.dark{background:linear-gradient(180deg,#0b2340,#0a1f38);color:#eef4ff}
+    section.dark .container{padding:64px 0}
+    h2{font-family:Merriweather,serif;color:#fff;margin:0 0 18px;font-size:clamp(22px,3vw,32px)}
+    section.light h2{color:var(--texto)}
+    p.lead{color:#cfd8e6}
+    .grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+    .tile{background:#0f2f56;border:1px solid rgba(255,255,255,.06);padding:18px;border-radius:14px}
+    .badge{font-size:12px;color:#ffe7ab}
+    .benefit{background:var(--branco);border:1px solid var(--cinza-2);border-radius:14px;padding:18px}
+    .benefit h4{margin:6px 0 8px;color:#0a1e38}
+    .benefit p{margin:0;color:#31445c}
+    .proof{display:flex;align-items:center;gap:14px;margin-top:10px}
+    .dot{width:8px;height:8px;background:var(--dourado);border-radius:999px}
+    /* Countdown */
+    .count{display:flex;gap:12px;margin:16px 0 6px;align-items:center}
+    .pill{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.15);padding:8px 12px;border-radius:10px}
+    /* FAQ */
+    details{background:#0f2f56;border:1px solid rgba(255,255,255,.08);border-radius:12px;padding:14px}
+    details+details{margin-top:10px}
+    details summary{cursor:pointer;font-weight:600}
+    /* Footer */
+    footer{background:#071527;color:#9fb2cc;border-top:1px solid rgba(255,255,255,.06)}
+    footer .container{padding:36px 0}
+    /* Responsive */
+    @media (max-width: 900px){
+      .hero-grid{grid-template-columns:1fr}
+      .grid-3{grid-template-columns:1fr}
+    }
+  </style>
+</head>
+<body>
+
+<!-- Sticky CTA -->
+<div class="sticky">
+  <div class="container wrap">
+    <div class="brand"><div class="logo"></div><span>VOCÊ É CAPAZ</span></div>
+    <a href="https://pay.kiwify.com.br/GQfR6qt" target="_blank" rel="noopener" class="btn">Baixar Agora</a>
+  </div>
+</div>
+
+<header class="hero">
+  <div class="container">
+    <div class="hero-grid">
+      <div>
+        <div class="kickers">
+          <span class="kicker">Método simples</span>
+          <span class="kicker">30 dias</span>
+          <span class="kicker">Disciplina sustentável</span>
+        </div>
+        <h1 class="headline">Transforme medo em coragem e construa disciplina sustentável em 30 dias.</h1>
+        <p class="sub">Sistema prático que integra <b>clareza mental</b>, <b>gestão emocional</b> e <b>micro-hábitos</b> — para avançar todos os dias, sem depender de motivação.</p>
+        <div class="count">
+          <span class="pill">Oferta ativa</span>
+          <span class="pill"><span id="dd">02</span>d : <span id="hh">11</span>h : <span id="mm">34</span>m</span>
+        </div>
+        <div style="margin-top:16px;display:flex;gap:12px;flex-wrap:wrap">
+          <a href="https://pay.kiwify.com.br/GQfR6qt" target="_blank" rel="noopener" class="btn">Baixar Agora</a>
+          <a href="#beneficios" class="btn outline">Ver como funciona</a>
+        </div>
+      </div>
+      <div class="book-mock">
+        <img src="assets/capa.jpg" alt="Capa do eBook Você é Capaz" />
+      </div>
+    </div>
+  </div>
+</header>
+
+<section class="dark" id="beneficios">
+  <div class="container">
+    <h2>O que você vai ganhar</h2>
+    <div class="grid-3">
+      <div class="tile"><div class="badge">01</div><h3>Clareza mental</h3><p class="lead">Metas simples, próximos passos definidos e foco.</p></div>
+      <div class="tile"><div class="badge">02</div><h3>Gestão emocional</h3><p class="lead">Reduza ansiedade, medo e autossabotagem.</p></div>
+      <div class="tile"><div class="badge">03</div><h3>Disciplina real</h3><p class="lead">Micro‑hábitos diários que viram resultados.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="light">
+  <div class="container">
+    <h2>O método por trás</h2>
+    <div class="grid-3">
+      <div class="benefit"><h4>Mecanismo</h4><p>Integra mente + emoção + ação em pequenos passos.</p></div>
+      <div class="benefit"><h4>Plano de 30 dias</h4><p>Roteiro semanal com metas e checklists.</p></div>
+      <div class="benefit"><h4>Ferramentas</h4><p>Exercícios práticos, exemplos e templates.</p></div>
+      <div class="benefit"><h4>Resultados</h4><p>Progresso visível sem depender de motivação.</p></div>
+      <div class="benefit"><h4>Manutenção</h4><p>Como manter a constância e evitar recaídas.</p></div>
+      <div class="benefit"><h4>Sem enrolação</h4><p>Direto ao ponto. Fácil de aplicar.</p></div>
+    </div>
+    <div style="margin-top:18px">
+      <a href="https://pay.kiwify.com.br/GQfR6qt" target="_blank" rel="noopener" class="btn">Quero começar agora</a>
+    </div>
+  </div>
+</section>
+
+<section class="dark">
+  <div class="container">
+    <h2>Bônus incluídos</h2>
+    <div class="grid-3">
+      <div class="tile"><div class="badge">B1</div><h3>Checklist diário</h3><p class="lead">10 min por dia para manter a rota.</p></div>
+      <div class="tile"><div class="badge">B2</div><h3>Template de metas</h3><p class="lead">Defina 1 meta por semana.</p></div>
+      <div class="tile"><div class="badge">B3</div><h3>Mapa anti‑queda</h3><p class="lead">Plano rápido para quando travar.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="light">
+  <div class="container">
+    <h2>Garantia</h2>
+    <p style="color:#425a78">Se em até 7 dias você não sentir evolução, devolvemos seu investimento. Risco zero.</p>
+    <div style="margin-top:16px">
+      <a href="https://pay.kiwify.com.br/GQfR6qt" target="_blank" rel="noopener" class="btn">Garantir meu acesso</a>
+    </div>
+  </div>
+</section>
+
+<section class="dark">
+  <div class="container">
+    <h2>Perguntas frequentes</h2>
+    <details><summary>Em quanto tempo vou ver resultados?</summary><p>Você já sentirá mudança na primeira semana. O plano completo dura 30 dias.</p></details>
+    <details><summary>Preciso de muito tempo por dia?</summary><p>Não. Entre 10 e 20 minutos diários são suficientes para aplicar o método.</p></details>
+    <details><summary>Funciona se eu já tentei e desisti?</summary><p>Sim. O método foca em micro‑passos e gestão emocional para evitar recaídas.</p></details>
+    <details><summary>Como recebo o eBook?</summary><p>Após a compra pela Kiwify, você recebe o e‑mail com acesso imediato ao arquivo.</p></details>
+  </div>
+</section>
+
+<footer>
+  <div class="container" style="display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;align-items:center">
+    <div>© <span id="ano"></span> Você é Capaz. Todos os direitos reservados.<br>
+    📧 E-mail: <a href="mailto:elo4mkt@gmail.com" style="color:#c6d1e3">elo4mkt@gmail.com</a></div>
+    <div><a href="#" style="color:#c6d1e3">Política de Privacidade</a> · <a href="#" style="color:#c6d1e3">Termos</a></div>
+  </div>
+</footer>
+
+<script>
+  // ano automático
+  document.getElementById('ano').textContent = new Date().getFullYear();
+  // rolagem suave para âncoras
+  document.querySelectorAll('a[href^="#"]').forEach(a=>{
+    a.addEventListener('click', e=>{
+      const id = a.getAttribute('href');
+      if(id.length>1){
+        e.preventDefault();
+        document.querySelector(id).scrollIntoView({behavior:'smooth'});
+      }
+    });
+  });
+  // contador (exemplo estático: 2 dias a partir de agora)
+  const end = Date.now() + 2*24*60*60*1000;
+  const dd=document.getElementById('dd'), hh=document.getElementById('hh'), mm=document.getElementById('mm');
+  setInterval(()=>{
+    const t = Math.max(0, end - Date.now());
+    const d = Math.floor(t/864e5);
+    const h = Math.floor((t%864e5)/36e5);
+    const m = Math.floor((t%36e5)/6e4);
+    dd.textContent = String(d).padStart(2,'0');
+    hh.textContent = String(h).padStart(2,'0');
+    mm.textContent = String(m).padStart(2,'0');
+  }, 1000*15);
+</script>
+</body>
+</html>
